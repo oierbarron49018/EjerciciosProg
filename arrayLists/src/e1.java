@@ -34,7 +34,7 @@ public class e1 {
             System.out.println("G - Insertar Posicion");
             System.out.println("H - Borrar Posicion");
             System.out.println("I - Suma y Media");
-            System.out.println("X - Finalizar");
+            System.out.println("X - \uD80D\uDC0D\uD80C\uDD53 \uD80C\uDFDE");
             op=sc.nextLine().trim().toUpperCase().charAt(0);
             switch (op){
                 case 'A'-> minMax();
